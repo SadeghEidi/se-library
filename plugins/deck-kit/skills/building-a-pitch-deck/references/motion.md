@@ -30,9 +30,10 @@ cross-fade, never a push, cube, or zoom.
   width mid-count and the number jitters sideways. This one detail is the
   difference between a count-up that looks premium and one that looks like a
   jQuery plugin.
-- **Ambient motion must be slow and singular.** The dark theme's aurora drifts
-  over 22 seconds. One slow thing in the background is atmosphere; two is a
-  screensaver.
+- **No ambient motion.** The dark theme's aurora is static since 2026-09-03.
+  It used to drift on a 22-second loop, and because the layer is fixed behind
+  every slide, each slide caught it at a different phase and the deck read as
+  twelve backgrounds. See `visual-system.md`, Colour roles.
 - **Stepped reveals are for when the order is the argument.** Never to hide a
   bullet list from a room that could have read it in three seconds.
 - **`prefers-reduced-motion` turns all of it off**, and the kit already honours

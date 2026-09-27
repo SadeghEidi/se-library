@@ -69,8 +69,9 @@ A theme sets tokens, and a slide only ever refers to the tokens.
 
 **Contrast:** on the light theme, ink-0 is 16:1 against the ground, ink-2 is
 7.3:1 and is the lightest that may carry prose. On a projector with a tired lamp
-you lose about a third of your contrast, which is why the light theme is the
-default for anything you do not control.
+you lose about a third of your contrast, which is the case for choosing
+`daylight` on a projector or screen you do not control, even though `midnight`
+is the default.
 
 **Light or dark:** `midnight` is the default. `daylight` is the one to reach
 for when a deck will mostly be read as a PDF on a laptop
