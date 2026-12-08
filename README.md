@@ -1,11 +1,11 @@
 # SE Library
 
-Claude Code plugins by [Sam Eidi](https://github.com/sameidi): tools and
+Claude Code plugins by [Sam Eidi](https://github.com/SadeghEidi): tools and
 judgement used on real work, packaged so anyone can install them in two
 commands.
 
 ```
-/plugin marketplace add sameidi/se-library
+/plugin marketplace add SadeghEidi/se-library
 /plugin install deck-kit@se-library
 ```
 
