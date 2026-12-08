@@ -2,18 +2,18 @@
   "name": "se-library",
   "owner": {
     "name": "Sam Eidi",
-    "url": "https://github.com/SadeghEidi"
+    "url": "https://github.com/sameidi"
   },
   "metadata": {
     "description": "SE Library: Claude Code plugins for real work. Tools and the judgement to use them, packaged so they install in two commands.",
-    "version": "2026.09.27"
+    "version": "2026.12.08"
   },
   "plugins": [
     {
       "name": "deck-kit",
       "source": "./plugins/deck-kit",
       "description": "Build a pitch deck as code. One shared kit (reveal.js, a layout and motion stylesheet, three themes), a tool that scaffolds, screenshots and exports a PDF, and a skill carrying the narrative frameworks, the visual system and the pre-send checklist. Decks come out brand-exact, reviewable in git, and identical on a laptop, a 4K monitor and a boardroom projector.",
-      "version": "2026.09.27",
+      "version": "2026.12.08",
       "category": "writing"
     }
   ]
